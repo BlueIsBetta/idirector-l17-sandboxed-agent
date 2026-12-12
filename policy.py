@@ -7,10 +7,6 @@ are denied by name before anything else is considered.
 """
 from tools import resolve_inside
 
-# Project: sandboxed-agent
-# Language: Python
-# Entry point: check_policy
-
 # tool -> {roles allowed, typed argument schema}
 ALLOWLIST = {
     "list_files": {"roles": {"reader", "writer", "admin"},
