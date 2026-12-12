@@ -1,8 +1,3 @@
-# Project: Sandboxed Agent Tools
-# Language: Python
-# Entry Point: tools.py
-# Description: Allowlisted typed tools for sandboxed operations — safe workspace-only I/O, path traversal blocking, audit-ready.
-
 """Allowlisted typed tools. Only these functions can ever run.
 
 Every tool takes the sandbox root first and only touches paths the
