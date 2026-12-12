@@ -43,3 +43,7 @@ hash-chain audit log.
 | tools.py | 1732 | 48ca0214b4289feb2607007bf2b9af31a24c8fc241f912128c0529c84d1fbbd8 |
 
 Note: this README adds this proof section to the delivered README.md (770 bytes, hash above); the other five artifact files are published as delivered.
+
+## Cleanup note (clean1, 2026-12-12)
+
+Narration/manifest prefixes were removed only from `policy.py` (manifest comment), `tools.py` (manifest header), and `audit.py` (filename line). Code and this proof README were otherwise preserved. Cleaned files therefore differ from the delivered manifest hashes above.
