@@ -1,4 +1,3 @@
-audit.py
 import hashlib
 import json
 
